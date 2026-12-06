@@ -1,12 +1,8 @@
 # Rubik's Cube Solver
 
-<!-- SUBMIT-TIME NOTE: replace OWNER and REPO below with the real GitHub
-owner and repository name before submitting; the gate refuses badge URLs
-that still hold placeholders. -->
-
 [![make.fun · rubiks-cube-solver-01-run-20261206](https://make.fun/badge/rubiks-cube-solver-01-run-20261206.svg)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261206?utm_source=github&utm_medium=readme&utm_campaign=rubiks-cube-solver-01-run-20261206)
-[![rank](https://make.fun/badge/rubiks-cube-solver-01-run-20261206/OWNER/REPO/rank.svg)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261206/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=rubiks-cube-solver-01-run-20261206)
-[![reward](https://make.fun/badge/rubiks-cube-solver-01-run-20261206/OWNER/REPO/reward.svg)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261206?utm_source=github&utm_medium=readme&utm_campaign=rubiks-cube-solver-01-run-20261206)
+[![rank](https://make.fun/badge/rubiks-cube-solver-01-run-20261206/2845039735-max/usee/rank.svg)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261206/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=rubiks-cube-solver-01-run-20261206)
+[![reward](https://make.fun/badge/rubiks-cube-solver-01-run-20261206/2845039735-max/usee/reward.svg)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261206?utm_source=github&utm_medium=readme&utm_campaign=rubiks-cube-solver-01-run-20261206)
 
 A Rubik's Cube solver for make.fun's "Build the best Rubik's Cube solver"
 bounty. One program, Node 22 standard library only, no network, no wall
